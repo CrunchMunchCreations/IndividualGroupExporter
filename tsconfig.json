@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "None",            // Blockbench scripts run standalone, not as ES Modules
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "outDir": "./dist",
+    "types": ["blockbench-types"] // Automatically loads the Blockbench typings
+  },
+  "include": ["src/**/*"]
+}
